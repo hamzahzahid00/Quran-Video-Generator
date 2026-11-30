@@ -16,7 +16,7 @@
   "IMAGE_CACHE_DIR": "cache/images",
   "BACKGROUNDS_DIR": "assets/backgrounds",
   "BACKGROUND_SOURCE": "assets/backgrounds/background6.png",
-  "ENABLE_ZOOM": true,
+  "ENABLE_ZOOM": false ,
   "BASMALA_TEXT": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
   "STOP_MARKS": [
     "۞", "۩", "⌂", "⃝", "⛊", "ۜ", "ۚ", "ۖ", "ۛ", "ۗ", "ۙ", "ۘ",
